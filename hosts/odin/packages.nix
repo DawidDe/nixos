@@ -78,6 +78,7 @@
 
     # ── Communication ────────────────────────────────────────
     vesktop
+    fluxer-canary-bin
     signal-desktop
 
     # ── Media / Creative ─────────────────────────────────────
