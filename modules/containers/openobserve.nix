@@ -21,7 +21,7 @@
   ];
 
   virtualisation.oci-containers.containers.openobserve = {
-    image = "public.ecr.aws/zinclabs/openobserve:v1.2.0";
+    image = "public.ecr.aws/zinclabs/openobserve:v1.2.0-arm64";
     user = "2008:2008";
     volumes = [
       "/opt/openobserve/data:/data"
