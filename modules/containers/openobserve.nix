@@ -1,0 +1,39 @@
+{
+  ...
+}:
+
+{
+  users.groups.openobserve = {
+    gid = 2008;
+  };
+
+  users.users = {
+    openobserve = {
+      uid = 2008;
+      group = "openobserve";
+      isSystemUser = true;
+    };
+  };
+
+  systemd.tmpfiles.rules = [
+    "d /opt/openobserve 0750 openobserve openobserve"
+    "d /opt/openobserve/data 0750 openobserve openobserve"
+  ];
+
+  virtualisation.oci-containers.containers.openobserve = {
+    image = "public.ecr.aws/zinclabs/openobserve:v1.2.0";
+    user = "2008:2008";
+    volumes = [
+      "/opt/openobserve/data:/data"
+    ];
+    environment = {
+      ZO_DATA_DIR = "/data";
+#      ZO_ROOT_USER_EMAIL = "";
+#      ZO_ROOT_USER_PASSWORD = "";
+    };
+    networks = [
+      "openobserve"
+    ];
+    autoStart = true;
+  };
+}
