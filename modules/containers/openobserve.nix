@@ -28,8 +28,8 @@
     ];
     environment = {
       ZO_DATA_DIR = "/data";
-#      ZO_ROOT_USER_EMAIL = "";
-#      ZO_ROOT_USER_PASSWORD = "";
+      ZO_ROOT_USER_EMAIL = "test.test@test.com";
+      ZO_ROOT_USER_PASSWORD = "test1234";
     };
     networks = [
       "openobserve"
