@@ -24,6 +24,7 @@
       "omni"
       "prometheus"
       "grafana"
+      "openobserve"
       "supertokens_supertokens"
     ];
     autoStart = true;
