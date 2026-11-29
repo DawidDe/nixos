@@ -20,7 +20,6 @@ in
     immich.enable = lib.mkEnableOption "Immich share user";
     prometheus.enable = lib.mkEnableOption "Prometheus user";
     grafana.enable = lib.mkEnableOption "Grafana user";
-    openobserve.enable = lib.mkEnableOption "Openobserve user";
   };
 
   config = lib.mkMerge [
@@ -129,15 +128,6 @@ in
         isSystemUser = true;
         uid = 2007;
         group = "grafana";
-      };
-    })
-
-    (lib.mkIf cfg.openobserve.enable {
-      users.groups.openobserve.gid = 2008;
-      users.users.openobserve = {
-        isSystemUser = true;
-        uid = 2008;
-        group = "openobserve";
       };
     })
   ];

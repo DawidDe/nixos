@@ -12,6 +12,5 @@
     ddns.enable = true;
     prometheus.enable = true;
     grafana.enable = true;
-    openobserve.enable = true;
   };
 }

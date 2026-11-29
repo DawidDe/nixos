@@ -26,7 +26,6 @@
     ../../modules/containers/omni.nix
     ../../modules/containers/prometheus.nix
     ../../modules/containers/grafana.nix
-    ../../modules/containers/openobserve.nix
   ];
 
   # Host-specific configurations
