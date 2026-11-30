@@ -22,7 +22,7 @@
   ];
 
   virtualisation.oci-containers.containers.grafana = {
-    image = "docker.io/grafana/grafana:13.0.14-distroless-slim@sha256:5e007368965b6a4192ee7b82a7df8fe181bfc6339b15a719fbfaa103e42cc997";
+    image = "docker.io/grafana/grafana:13.3.2-distroless-slim@sha256:1725b68be6b62d7e81c8bee7829b26775b74126647c3d1b19029add4050cb8c5";
     user = "2007:2007";
     volumes = [
       "/opt/grafana/data:/var/lib/grafana"

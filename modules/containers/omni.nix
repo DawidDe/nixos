@@ -25,7 +25,7 @@
   ];
 
   virtualisation.oci-containers.containers.omni = {
-    image = "ghcr.io/siderolabs/omni:v1.13.3@sha256:fa41c8688c7c6e0003629c2bc6aafa218f6906ca905e8a01b25a71103edca15e";
+    image = "ghcr.io/siderolabs/omni:v1.14.1@sha256:3b6a65fb8ac5e877161aa80c781437293e0907c15d8e18ec413ce0fc4af8715a";
     extraOptions = [
       "--read-only"
       "--cap-drop=ALL"
