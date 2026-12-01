@@ -133,7 +133,7 @@ in
     })
 
     (lib.mkIf cfg.loki.enable {
-      users.groups.loki.gid = 2007;
+      users.groups.loki.gid = 2008;
       users.users.loki = {
         isSystemUser = true;
         uid = 2008;
