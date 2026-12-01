@@ -20,6 +20,7 @@ in
     immich.enable = lib.mkEnableOption "Immich share user";
     prometheus.enable = lib.mkEnableOption "Prometheus user";
     grafana.enable = lib.mkEnableOption "Grafana user";
+    loki.enable = lib.mkEnableOption "Loki user";
   };
 
   config = lib.mkMerge [
@@ -128,6 +129,15 @@ in
         isSystemUser = true;
         uid = 2007;
         group = "grafana";
+      };
+    })
+
+    (lib.mkIf cfg.loki.enable {
+      users.groups.loki.gid = 2007;
+      users.users.loki = {
+        isSystemUser = true;
+        uid = 2008;
+        group = "loki";
       };
     })
   ];
