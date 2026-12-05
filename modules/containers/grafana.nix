@@ -28,7 +28,7 @@
       "/opt/grafana/data:/var/lib/grafana"
     ];
     environment = {
-      root_url = "https://grafana.dawidde.de/";
+      GF_SERVER_ROOT_URL = "https://grafana.dawidde.de/";
     };
     networks = [
       "grafana"
