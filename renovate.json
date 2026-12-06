@@ -5,6 +5,10 @@
     ":dependencyDashboard",
     "docker:pinDigests"
   ],
+  "enabledManagers": [
+    "nix",
+    "custom.regex"
+  ],
   "nix": {
     "enabled": true
   },
