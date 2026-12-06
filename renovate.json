@@ -30,6 +30,11 @@
   ],
   "packageRules": [
     {
+      "description": "Compare Pangolin EE image tags by their numeric version",
+      "matchPackageNames": ["ghcr.io/fosrl/pangolin"],
+      "versioning": "regex:^(?<compatibility>ee-)(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)$"
+    },
+    {
       "description": "Group all container image updates together",
       "matchDatasources": ["docker"],
       "groupName": "container images"
