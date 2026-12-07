@@ -8,8 +8,6 @@
     ./disko-config.nix
     ./packages.nix
     ./default.nix
-    ./pool.nix
-    ./shares.nix
 
     # Core modules
     ../../modules/core/locale.nix
