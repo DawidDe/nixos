@@ -32,13 +32,8 @@
 
   # Unlock disk1
   environment.etc."crypttab".text = ''
-    disk1 UUID=cc60fc5c-96d9-4dbe-bee4-8cc916609068 /run/secrets/keyfile luks,nofail
+    disk1 UUID=cc60fc5c-96d9-4dbe-bee4-8cc916609068 /run/secrets/keyfile luks,nofail,x-systemd.after=sops-nix.service,x-systemd.requires=sops-nix.service
   '';
-
-  systemd.services."systemd-cryptsetup@disk1" = {
-    after = [ "sops-nix.service" ];
-    wants = [ "sops-nix.service" ];
-  };
 
   # Mount Btrfs
   fileSystems."/mnt/disks/disk1" = {
