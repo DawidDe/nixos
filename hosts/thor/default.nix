@@ -40,7 +40,6 @@
     device = "/dev/mapper/disk1";
     fsType = "btrfs";
     options = [
-      "subvol=@data"
       "compress=zstd:3"
       "noatime"
       "nofail"
