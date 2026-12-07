@@ -32,14 +32,20 @@
 
   # Unlock disk1
   environment.etc."crypttab".text = ''
-    disk1 UUID=cc60fc5c-96d9-4dbe-bee4-8cc916609068 /run/secrets/keyfile luks,nofail,x-systemd.after=sops-nix.service,x-systemd.requires=sops-nix.service
+    disk1 UUID=cc60fc5c-96d9-4dbe-bee4-8cc916609068 /run/secrets/keyfile luks,nofail,x-systemd.device-timeout=15s
   '';
 
   # Mount Btrfs
   fileSystems."/mnt/disks/disk1" = {
     device = "/dev/mapper/disk1";
     fsType = "btrfs";
-    options = [ "subvol=@data" "compress=zstd:3" "noatime" "nofail" ];
+    options = [
+      "subvol=@data"
+      "compress=zstd:3"
+      "noatime"
+      "nofail"
+      "x-systemd.device-timeout=15s"
+    ];
   };
 
   # Pool disks via mergerfs
@@ -56,7 +62,9 @@
       "moveonenospc=true"
       "minfreespace=20G"
       "fsname=mergerfs_pool"
+      "nofail"
       "x-systemd.requires=/mnt/disks/disk1"
+      "x-systemd.after=/mnt/disks/disk1"
     ];
   };
 
