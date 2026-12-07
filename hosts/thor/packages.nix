@@ -7,7 +7,8 @@
   environment.systemPackages = with pkgs; [
     nano
     htop
-    zfs
+    mergerfs
+    mergerfs-tools
     screen
   ];
 }
