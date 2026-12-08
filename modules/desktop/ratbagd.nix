@@ -1,0 +1,9 @@
+{
+  ...
+}:
+
+{
+  services.ratbagd = {
+    enable = true;
+  };
+}

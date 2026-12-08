@@ -97,6 +97,7 @@
     # ── Security / VPN / Passwords ───────────────────────────
     proton-vpn-cli
     pangolin-cli
+    piper
 
     # ── local llm ────────────────────────────────────────────
     llama-cpp-vulkan

@@ -29,6 +29,7 @@
     ../../modules/desktop/pcscd.nix
     ../../modules/desktop/bluetooth.nix
     ../../modules/desktop/fonts.nix
+    ../../modules/desktop/ratbagd.nix
 
     # Services
     ../../modules/services/tailscale.nix
