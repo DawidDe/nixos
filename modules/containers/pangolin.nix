@@ -89,7 +89,7 @@
 
   virtualisation.oci-containers.containers = {
     pangolin = {
-      image = "ghcr.io/fosrl/pangolin:ee-1.27.2@sha256:63229afbc12b6977082810d63d602fe524b908a24f80d54c3dfd98f7641d6778";
+      image = "ghcr.io/fosrl/pangolin:ee-1.28.0@sha256:624b41cbf7dd83ce151efeb223ed76f10da4ca817ac112c192bd26fd4f63af37";
       user = "2000:2000";
       volumes = [
         "/opt/pangolin/config:/app/config"
@@ -130,7 +130,7 @@
     };
 
     traefik = {
-      image = "ghcr.io/traefik/traefik:v3.8.0@sha256:cd3078e07dfe0c551b1df6fca2697c52f35da0a18c7bd81da4d3b1f012405098";
+      image = "ghcr.io/traefik/traefik:v3.8.1@sha256:e7db1d52872c35deece0a5094549bd49ff8f63f940b88b92b9fc6a48a80c729a";
       user = "2000:2000";
       volumes = [
         "/opt/pangolin/config/traefik:/etc/traefik:ro"
