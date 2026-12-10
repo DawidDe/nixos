@@ -89,7 +89,7 @@
 
   virtualisation.oci-containers.containers = {
     pangolin = {
-      image = "ghcr.io/fosrl/pangolin:ee-1.28.2@sha256:a91335b0f7d7adb60a5d68a72f291ca24fbb1a2adfcb9869987851ab2adc7849";
+      image = "ghcr.io/fosrl/pangolin:ee-1.28.3@sha256:be03171a2f79f0d925a389dd6169eb321fd99f3702d6b49c74f180253381ad82";
       user = "2000:2000";
       volumes = [
         "/opt/pangolin/config:/app/config"
