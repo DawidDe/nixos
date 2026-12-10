@@ -29,7 +29,7 @@
   };
 
   virtualisation.oci-containers.containers.pocket-id = {
-    image = "ghcr.io/pocket-id/pocket-id:v2.19.3@sha256:189e03bb73bb86d7108fe81cbe2237c408cff2176b14cd7a39cc12a2ee8b2762";
+    image = "ghcr.io/pocket-id/pocket-id:next@sha256:1a3d0712ffe3c5a13e5b3b94720b57794323a9c30c4dd1966980b30cfc7a2d29";
     user = "2001:2001";
     volumes = [
       "/opt/pocket-id:/app/data"
