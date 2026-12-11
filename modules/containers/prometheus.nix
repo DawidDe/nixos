@@ -17,7 +17,7 @@
   };
 
   virtualisation.oci-containers.containers.prometheus = {
-    image = "ghcr.io/prometheus/prometheus:v3.16.0@sha256:a85a695dd2368d80b5ce4cbd3ac1e4591b2273fa4fcbe353ac8f24d58254bc1b";
+    image = "ghcr.io/prometheus/prometheus:v3.17.0@sha256:0826cdba1ebc00f138d93be3bf591da851574527967f7cba7d4f7aa8ccb6488e";
     user = "2006:2006";
     volumes = [
       "prometheus_data:/prometheus"
