@@ -34,7 +34,7 @@
     openvpn
     libreoffice
     vscodium
-    vscode
+    vscode-fhs
     antigravity
     superfile
     drawio
