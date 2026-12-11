@@ -16,6 +16,10 @@
     };
   };
 
+  systemd.tmpfiles.rules = [
+    "d /opt/pocket-id 0750 pocket-id pocket-id"
+  ];
+
   sops.secrets."pocket-id-env" = {
     sopsFile = ../../secrets/pocket-id.env;
     format = "dotenv";
@@ -28,7 +32,7 @@
     image = "ghcr.io/pocket-id/pocket-id:v3.0.0@sha256:1245337d448f53626d7dad60babd8971360ffc1feef7950a49664b6ba69d7002";
     user = "2001:2001";
     volumes = [
-      "pocket-id_data:/app/data"
+      "/opt/pocket-id:/app/data"
     ];
     environment = {
       # General
