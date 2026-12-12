@@ -59,6 +59,7 @@
     age-plugin-yubikey
     bruno
     ruff
+    rustc
 
     # ── Kubernetes / Infrastructure ──────────────────────────
     kubectl
