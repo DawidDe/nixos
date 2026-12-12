@@ -60,6 +60,7 @@
     bruno
     ruff
     rustc
+    cargo
 
     # ── Kubernetes / Infrastructure ──────────────────────────
     kubectl
