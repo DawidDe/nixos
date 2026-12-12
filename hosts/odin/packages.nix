@@ -61,7 +61,7 @@
     ruff
     rustc
     cargo
-
+    rustup
     # ── Kubernetes / Infrastructure ──────────────────────────
     kubectl
     kubelogin-oidc
