@@ -60,6 +60,16 @@
     wantedBy = [ "multi-user.target" ];
     after = [ "sops-nix.service" ];
     wants = [ "sops-nix.service" ];
+    before = [
+      "docker-pangolin.service"
+      "docker-traefik.service"
+    ];
+
+    restartTriggers = [
+      config.sops.secrets.pangolin-config.sopsFile
+      config.sops.secrets.traefik-dynamic_config.sopsFile
+      config.sops.secrets.traefik-traefik_config.sopsFile
+    ];
 
     serviceConfig = {
       Type = "oneshot";
@@ -67,23 +77,17 @@
     };
 
     script = ''
-      if [ ! -e /opt/pangolin/config/config.yml ]; then
-        install -o pangolin -g pangolin -m 0640 \
-          ${config.sops.secrets.pangolin-config.path} \
-          /opt/pangolin/config/config.yml
-      fi
+      install -o pangolin -g pangolin -m 0640 \
+        ${config.sops.secrets.pangolin-config.path} \
+        /opt/pangolin/config/config.yml
 
-      if [ ! -e /opt/pangolin/config/traefik/dynamic_config.yml ]; then
-        install -o pangolin -g pangolin -m 0640 \
-          ${config.sops.secrets.traefik-dynamic_config.path} \
-          /opt/pangolin/config/traefik/dynamic_config.yml
-      fi
+      install -o pangolin -g pangolin -m 0640 \
+        ${config.sops.secrets.traefik-dynamic_config.path} \
+        /opt/pangolin/config/traefik/dynamic_config.yml
 
-      if [ ! -e /opt/pangolin/config/traefik/traefik_config.yml ]; then
-        install -o pangolin -g pangolin -m 0640 \
-          ${config.sops.secrets.traefik-traefik_config.path} \
-          /opt/pangolin/config/traefik/traefik_config.yml
-      fi
+      install -o pangolin -g pangolin -m 0640 \
+        ${config.sops.secrets.traefik-traefik_config.path} \
+        /opt/pangolin/config/traefik/traefik_config.yml
     '';
   };
 
