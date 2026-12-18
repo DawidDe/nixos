@@ -1,0 +1,9 @@
+{
+  ...
+}:
+
+{
+  hardware.xpadneo = {
+    enable = true;
+  };
+}

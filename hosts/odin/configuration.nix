@@ -30,6 +30,7 @@
     ../../modules/desktop/bluetooth.nix
     ../../modules/desktop/fonts.nix
     ../../modules/desktop/ratbagd.nix
+    ../../modules/desktop/xpadneo.nix
 
     # Services
     ../../modules/services/tailscale.nix
