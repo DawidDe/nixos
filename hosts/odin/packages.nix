@@ -88,7 +88,7 @@
     spotify
     vlc
     obs-studio
-    #davinci-resolve
+    davinci-resolve
     kicad
 
     # ── Gaming ────────────────────────────────────────────────
