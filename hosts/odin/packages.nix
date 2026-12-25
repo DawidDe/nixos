@@ -38,7 +38,6 @@
     superfile
     drawio
     yubioath-flutter
-    basalt.packages.x86_64-linux.basalt-launcher-dev
 
     # ── Development / Programming ────────────────────────────
     python314
