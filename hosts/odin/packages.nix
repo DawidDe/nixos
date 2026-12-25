@@ -105,4 +105,7 @@
     llama-cpp-vulkan
   ];
 
+  programs.obs-studio = {
+    enableVirtualCamera = true;
+  };
 }
