@@ -10,5 +10,6 @@
     mergerfs
     mergerfs-tools
     screen
+    jdk25
   ];
 }
