@@ -87,7 +87,6 @@
     vlc
     obs-studio
     #davinci-resolve
-    kdenlive
     kicad
 
     # ── Gaming ────────────────────────────────────────────────
