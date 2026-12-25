@@ -1,6 +1,5 @@
 {
   pkgs,
-  basalt,
   ...
 }:
 
@@ -97,6 +96,7 @@
     heroic
     satisfactorymodmanager
     bs-manager
+    modrinth-app
 
     # ── Security / VPN / Passwords ───────────────────────────
     proton-vpn-cli
