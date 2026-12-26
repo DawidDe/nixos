@@ -5,7 +5,7 @@
 {
   services.comin = {
     enable = true;
-    repositorySubDir = "nixos";
+    repositorySubdir = "nixos";
     remotes = [
       {
         name = "origin";
