@@ -10,7 +10,7 @@
   };
 
   virtualisation.oci-containers.containers.newt = {
-    image = "ghcr.io/fosrl/newt:1.22.2@sha256:811c1b8c383f344b60e9a264bcc4b087496de9b4a56637e7fc78e3b43c587f34";
+    image = "ghcr.io/fosrl/newt:1.23.0@sha256:15e689ad40b9cfea2794430303805b6019ffe946e8be836945b5adb5082dbc56";
     environment = {
       PANGOLIN_ENDPOINT = "https://pangolin.dawidde.de";
     };
